@@ -19,17 +19,17 @@ class ProductDetailsView(mixins.RetrieveModelMixin,mixins.DestroyModelMixin,mixi
       serializer_class=ProductSerializer
       permission_classes = [IsAuthenticated]
 
-      def get(self,request,id):
-           return self.retrieve(request,id)
+      def get(self,request,pk):
+           return self.retrieve(request,pk=pk)
 
-      def patch(self,request,id):
-        return self.update(request,id)
+      def patch(self,request,pk):
+        return self.update(request,pk=pk)
       
-      def partial_update(self,request,id):
-         return self.partial_update(request,id)
+      def partial_update(self,request,pk):
+         return self.partial_update(request,pk=pk)
       
-      def delete(self,request,id):
-        return self.destroy(request,id)
+      def delete(self,request,pk):
+        return self.destroy(request,pk=pk)
                  
                  
                  
